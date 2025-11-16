@@ -1,0 +1,7 @@
+{
+  "name": "DocuScan AI",
+  "description": "A powerful document scanner and OCR tool supporting Arabic and English, powered by Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
